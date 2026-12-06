@@ -1,0 +1,18 @@
+body{font-family:system-ui,sans-serif;background:#f4f5f7;margin:0}
+main{max-width:420px;margin:40px auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 2px 8px #0002}
+form{display:flex;gap:8px}
+input{flex:1;padding:8px}
+button{padding:8px 12px;cursor:pointer}
+ul{list-style:none;padding:0}
+li{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #eee}
+li span{cursor:pointer;flex:1}
+li.done span{text-decoration:line-through;color:#888}
+
+
+
+
+
+
+
+
+
